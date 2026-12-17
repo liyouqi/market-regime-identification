@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_update": "2026-12-16 10:42:03 UTC",
-    "data_date": "2026-12-16",
+    "last_update": "2026-12-17 04:03:09 UTC",
+    "data_date": "2026-12-17",
     "mode": "production",
     "data_freshness": "up-to-date"
   },
@@ -9,9 +9,9 @@
     "regime": "fear",
     "regime_id": 0,
     "confidence": 54.2,
-    "btc_price": 43702.0,
-    "fg_index": 6.0,
-    "volatility_7d": 0.4118,
+    "btc_price": 45071.0,
+    "fg_index": 8.0,
+    "volatility_7d": 0.525,
     "market_breadth": 5.0
   },
   "period_stats": {
@@ -32,21 +32,14 @@
     }
   },
   "regime_stats": {
-    "avg_fear_duration": 19.695652173913043,
-    "avg_greed_duration": 12.0,
+    "avg_fear_duration": 19.73913043478261,
+    "avg_greed_duration": 11.956521739130435,
     "total_switches": 45,
-    "current_duration": 55
+    "current_duration": 56
   },
   "last_switch": null,
   "history": {
     "7d": [
-      {
-        "date": "2026-12-09",
-        "regime": "fear",
-        "regime_id": 0,
-        "confidence": 60.6,
-        "btc_price": 48323.0
-      },
       {
         "date": "2026-12-10",
         "regime": "fear",
@@ -95,16 +88,16 @@
         "regime_id": 0,
         "confidence": 69.2,
         "btc_price": 43702.0
+      },
+      {
+        "date": "2026-12-17",
+        "regime": "fear",
+        "regime_id": 0,
+        "confidence": 68.7,
+        "btc_price": 45071.0
       }
     ],
     "30d": [
-      {
-        "date": "2026-11-16",
-        "regime": "fear",
-        "regime_id": 0,
-        "confidence": 73.7,
-        "btc_price": 65066.0
-      },
       {
         "date": "2026-11-17",
         "regime": "fear",
@@ -314,16 +307,16 @@
         "regime_id": 0,
         "confidence": 69.2,
         "btc_price": 43702.0
+      },
+      {
+        "date": "2026-12-17",
+        "regime": "fear",
+        "regime_id": 0,
+        "confidence": 68.7,
+        "btc_price": 45071.0
       }
     ],
     "100d": [
-      {
-        "date": "2026-09-07",
-        "regime": "greed",
-        "regime_id": 1,
-        "confidence": 77.7,
-        "btc_price": 79864.0
-      },
       {
         "date": "2026-09-08",
         "regime": "greed",
@@ -1023,16 +1016,16 @@
         "regime_id": 0,
         "confidence": 69.2,
         "btc_price": 43702.0
+      },
+      {
+        "date": "2026-12-17",
+        "regime": "fear",
+        "regime_id": 0,
+        "confidence": 68.7,
+        "btc_price": 45071.0
       }
     ],
     "365d": [
-      {
-        "date": "2025-12-16",
-        "regime": "fear",
-        "regime_id": 0,
-        "confidence": 69.5,
-        "btc_price": 87843.98
-      },
       {
         "date": "2025-12-17",
         "regime": "fear",
@@ -3573,17 +3566,17 @@
         "regime_id": 0,
         "confidence": 69.2,
         "btc_price": 43702.0
+      },
+      {
+        "date": "2026-12-17",
+        "regime": "fear",
+        "regime_id": 0,
+        "confidence": 68.7,
+        "btc_price": 45071.0
       }
     ]
   },
   "calendar": [
-    {
-      "date": "2024-12-16",
-      "regime": "greed",
-      "regime_id": 1,
-      "confidence": 74.1,
-      "btc_price": 106029.72
-    },
     {
       "date": "2024-12-17",
       "regime": "greed",
@@ -8679,6 +8672,13 @@
       "regime_id": 0,
       "confidence": 69.2,
       "btc_price": 43702.0
+    },
+    {
+      "date": "2026-12-17",
+      "regime": "fear",
+      "regime_id": 0,
+      "confidence": 68.7,
+      "btc_price": 45071.0
     }
   ],
   "historical_events": [
